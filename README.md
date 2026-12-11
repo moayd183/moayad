@@ -1,3 +1,3 @@
 # Zaytouna 3 exam simulator
 
-Arabic practice app for the supplied 527-page PDF. The repository contains the index and interface; the user's original PDF is opened and stored locally in the browser, not uploaded. Run with any static HTTP server. Render serves the `zaytouna-full` branch. 146 sections, 1,773 indexed questions, 45 answers flagged for review. No scores are assigned to flagged answers.
+Ready-to-use Arabic practice site: 146 sections and 1,773 indexed questions. Source images are included in assets and loaded on demand; no visitor upload required. Optional high-resolution original PDF can be placed in the root as `source.pdf` and is detected automatically. Errors, mastery and zoom preference persist in local browser storage. Render deploys `zaytouna-full`. 45 unverified answers excluded from scoring by default.
